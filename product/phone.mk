@@ -15,6 +15,7 @@
 
 $(call inherit-product, device/generic/goldfish/product/handheld.mk)
 $(call inherit-product, device/generic/goldfish/product/base_phone.mk)
+$(call inherit-product-if-exists, benzeneos/benzened/benzened.mk)
 
 PRODUCT_COPY_FILES += \
     device/generic/goldfish/data/etc/advancedFeatures.ini:advancedFeatures.ini \
