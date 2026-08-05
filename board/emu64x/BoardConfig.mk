@@ -22,3 +22,6 @@ TARGET_2ND_ARCH_VARIANT := x86_64
 include device/generic/goldfish/board/BoardConfigCommon.mk
 
 BOARD_USERDATAIMAGE_PARTITION_SIZE := 576716800
+
+# Every app's dexpreopt waits on dex_bootjars_input, serializing the build tail.
+DISABLE_PREOPT_BOOT_IMAGES := true
